@@ -7,3 +7,7 @@ void ShowTasks()
 {
     cout<<"no tasks avaliable."<<endl;
 }
+void AddTask()
+{
+    cout<<"تمت اضافة المهمة بنجاح"<<endl;
+}

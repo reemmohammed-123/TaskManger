@@ -7,6 +7,7 @@ int main()
 {
     cout<<"=== Task Manger ==="<<endl;
     ShowTasks();
+    AddTask();
     return 0;
     
 }
