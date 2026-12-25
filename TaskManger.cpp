@@ -11,3 +11,8 @@ void AddTask()
 {
     cout<<"تمت اضافة المهمة بنجاح"<<endl;
 }
+void DeleteTask()
+{
+   cout<<"Task deleted successfuly "<<endl;
+
+ }
